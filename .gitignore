@@ -1,0 +1,16 @@
+out/
+sources.txt
+# Compiled Java files and build folders
+bin/
+out/
+*.class
+
+# Local runtime data (remove this line if you want sample data on GitHub)
+data/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
