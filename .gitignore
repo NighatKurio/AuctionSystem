@@ -5,8 +5,7 @@ bin/
 out/
 *.class
 
-# Local runtime data (remove this line if you want sample data on GitHub)
-data/
+
 
 # IDE and OS files
 .vscode/
