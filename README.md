@@ -153,7 +153,7 @@ On first start, the system creates the default administrator account:
 
 *Online Auction System · Java Swing & Data Structures*
 
-Name	Roll Number
+Group Members : Name    and 	Roll Number
 
 - Nighat	023-25-0172
 - Maryam	023-25-0162
